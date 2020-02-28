@@ -2,7 +2,7 @@ Welcome to the test1 wiki!
 
 | DLL                             | Organisation | Responsible        | Status     | Comments                 |
 | ------------------------------- | ------------ | ------------------ | ---------- | ------------------------ |
-|PCAxis.Core.dll                  | SCB          | xzczxcxzc          | Converted  |                          |
+|PCAxis.Core.dll | SCB  | | | |
 |PCAxis.Common.dll | SCB  | | | |
 PxMenu.dll | SCB | | | |
 PCAxis.PX.Core.dll | SCB | | | |
@@ -27,3 +27,5 @@ PCAxis.Sql.Exceptions.dll | SSB | | | |
 PCAxis.Sql.DbConfig.dll | SSB | | | |
 PCAxis.Search.dll | SCB | | | |
 PX.Database.dll | SCB | | | |
+
+Status can be: Working, Converted, Tested or Done.
